@@ -47,7 +47,7 @@ These dynamic widgets automatically track and report my open-source code contrib
 - 🗣️ **Languages Spoken:** Dari / Persian
 - 📧 **Email Direct:** sakhinizhad@gmail.com
 - 📱 **Contact Number:** +93 70 106 3679
-- 🔗 **Professional Network:** [LinkedIn Profile](https://linkedin.com)
+- 🔗 **Professional Network:** [LinkedIn Profile](www.linkedin.com/in/nisar-ahmed-sakhi-nejad-875b9b342)
 
 <p align="left">
   <img src="https://komarev.com" />
