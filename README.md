@@ -1,54 +1,92 @@
-# 👋 Hi, I'm Nisar Ahmad SakhNejad
+<div align="center">
+   <h1>Hi there, I'm <a href="https://github.com">Nisar Ahmad</a> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"> </h1>
+   <img src="https://pronoun.cyou/x/y?subject=He&object=Him&height=20"> 
+</div>
 
-### 🚀 Computer Science Student & Junior Front-End Developer
-
-I am an undergraduate Computer Science student based in Mazar-i-Sharif, Afghanistan. I am passionate about software engineering, web ecology, and crafting modern, responsive user interfaces. My primary focus is building practical web applications while transitioning from theoretical concepts into production-ready code.
-
----
-
-### 🛠️ Technical Arsenal (Skills)
-
-| Domain | Technologies & Tools |
-| :--- | :--- |
-| **Frontend Development** | ![HTML5](https://shields.io) ![CSS3](https://shields.io) ![TailwindCSS](https://shields.io) |
-| **JavaScript Ecosystem** | ![JavaScript](https://shields.io) ![React](https://shields.io) |
-| **Tools & Environment** | ![Git](https://shields.io) ![GitHub](https://shields.io) ![VS Code](https://shields.io) |
-
----
-
-### 📂 Professional Focus & Core Philosophies
-
-- 🎓 Currently pursuing a Bachelor's Degree in **Computer Science**.
-- 💻 Actively strengthening core **JavaScript (ES6+)** runtime concepts and dynamic DOM interactions.
-- ⚛️ Transitioning into component-based architectures with **React** to develop scalable web structures.
-- 📱 Emphasizing **Responsive Web Design** to ensure cross-device consistency and intuitive user journeys.
-- 🔬 Dedicated to building hands-on personal software and web projects rather than relying solely on theory.
-
----
-
-### 📊 GitHub Diagnostics & Analytics
-
-These dynamic widgets automatically track and report my open-source code contributions and language analytics from my public repositories:
-
-<p align="left">
-  <img src="https://vercel.app" width="48%" alt="GitHub Metrics" />
-  <img src="https://vercel.app" width="48%" alt="Top Languages" />
+<p align="center">
+  <a href="https://linkedin.com"><img src="https://shields.io" /></a>
+  <a href="https://github.com"><img src="https://shields.io" /></a>
 </p>
 
-<p align="left">
-  <img src="https://herokuapp.com" alt="GitHub Streak" />
+<div align="center">
+  <h3><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 🙎 Nisar Ahmad Sakhi Nizhad | 💻 Junior Front-End Developer | 🛸 Mazar-i-Sharif, Afghanistan <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"></h3>
+</div>
+
+<p align="center">
+   <a href="https://github.com"><img alt="GitHub Followers" src="https://shields.io"></a>
+</p>
+ 
+<h5 align="center">
+   <i>⚡️I don’t trust people who don’t write SQL queries in uppercase⚡️</i>
+</h5>
+
+<br />
+
+<table align="center" width="100%">
+  <tr>
+    <td width="55%" valign="top">
+      <h3>I'm a Computer Science student and web developer.</h3>
+      <ul>
+        <li>🎓 Currently pursuing a Bachelor's Degree in <b>Computer Science</b>.</li>
+        <li>🥀 Deepening my core skills in <b>JavaScript</b> and building functional CRUD projects.</li>
+        <li>⚛️ Currently learning and transitioning into <b>React</b> component architectures.</li>
+        <li>📱 Focused on crafting modern, <b>Responsive Web Designs</b> that adapt perfectly across devices.</li>
+        <li>🔬 Passionate about building hands-on real-world web projects instead of just memorizing theory.</li>
+        <li>All about writing clean layouts and living life at its best.</li>
+      </ul>
+    </td>
+    <td width="45%" align="center">
+      <img height="220px" alt="Coding GIF" src="https://media.giphy.com/media/3FjEPbKqEPhPpmC8uY/giphy.gif" />
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<p align="center">
+  <h4>Front-End Development | Practical Software Architecture</h4>
 </p>
 
----
+<p align="center">
+  <a href="https://github.com"> 
+    <img src="https://vercel.app"/>
+  </a>
+</p>
 
-### 📬 Connect & Collaborate
+<br />
 
-- 💼 **Career Objective:** Junior Front-End Developer position focused on building modern, optimized, and user-centric web interfaces while continuously embracing cutting-edge web development standards.
-- 🗣️ **Languages Spoken:** Dari / Persian
-- 📧 **Email Direct:** sakhinizhad@gmail.com
-- 📱 **Contact Number:** +93 70 106 3679
-- 🔗 **Professional Network:** [LinkedIn Profile](www.linkedin.com/in/nisar-ahmed-sakhi-nejad-875b9b342)
+### 🛠️ Languages and Tools
 
-<p align="left">
+<p align="center">
+  
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</p>
+
+<br />
+
+### 🛰️ What I Do
+
+<p align="center">
+   <img src="https://media.giphy.com/media/f9XgHHnPnDjOF1hWpl/giphy.gif" width="60%" />
+</p>
+   
+<br />
+
+<h2 align="center">🤝 Support</h2>
+
+<p align="center">🎀 Contributions (<a href="https://guides.github.com/introduction/flow" title="GitHub flow">GitHub Flow</a>), 🔥 issues, and 🥮 feature requests are most welcome!</p>
+<p align="center">💙 If you like my projects, Give them ⭐ and Share it with friends!</p>
+
+<p align="center">Made with ❤️ in Afghanistan</p>
+<h1 align='center'>⚡️<i>Stay awesome!</i>⚡️</h1>
+
+<p align="center">
   <img src="https://komarev.com" />
 </p>
