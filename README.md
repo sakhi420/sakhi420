@@ -3,21 +3,15 @@
    <img src="https://pronoun.cyou/x/y?subject=He&object=Him&height=20"> 
 </div>
 
-<p align="center">
-  <a href="https://linkedin.com"><img src="https://shields.io" /></a>
-  <a href="https://github.com"><img src="https://shields.io" /></a>
-</p>
+
 
 <div align="center">
-  <h3><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 🙎 Nisar Ahmad Sakhi Nizhad | 💻 Junior Front-End Developer | 🛸 Mazar-i-Sharif, Afghanistan <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"></h3>
+  <h3><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">  Nisar Ahmad Sakhi Nizhad | 💻 Junior Front-End Developer | 🛸 Mazar-i-Sharif, Afghanistan <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"></h3>
 </div>
 
-<p align="center">
-   <a href="https://github.com"><img alt="GitHub Followers" src="https://shields.io"></a>
-</p>
- 
+
 <h5 align="center">
-   <i>⚡️I don’t trust people who don’t write SQL queries in uppercase⚡️</i>
+   <i>Code works. Code is stable. Don't look at it, don't breathe on it 😎</i>
 </h5>
 
 <br />
@@ -36,8 +30,9 @@
       </ul>
     </td>
     <td width="45%" align="center">
-      <img height="220px" alt="Coding GIF" src="https://media.giphy.com/media/3FjEPbKqEPhPpmC8uY/giphy.gif" />
-    </td>
+
+   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbnYxMXh5M2t3eHN1YWpsZGQxbGNidWh2cjN4aWZoMnZtazJkcGZtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3oKIPnAiaMCws8nOsE/giphy.gif" />
+   </td>
   </tr>
 </table>
 
@@ -63,6 +58,8 @@
    </h1>
 
 <br />
+
+<br>
 
 ### 🛰️ What I Do
 
