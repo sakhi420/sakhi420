@@ -1,6 +1,6 @@
 <div align="center">
-   <h1>Hi there, I'm <a href="https://github.com">Nisar Ahmad</a> <img src="https://giphy.com" width="25px"> </h1>
-   <img src="https://pronoun.cyou"> 
+   <h1>Hi there, I'm <a href="https://github.com">Nisar Ahmad</a> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"> </h1>
+   <img src="https://pronoun.cyou/x/y?subject=He&object=Him&height=20"> 
 </div>
 
 <p align="center">
@@ -9,7 +9,7 @@
 </p>
 
 <div align="center">
-  <h3><img src="https://giphy.com" width="30"> 🙎 Nisar Ahmad Sakhi Nizhad | 💻 Junior Front-End Developer | 🛸 Mazar-i-Sharif, Afghanistan <img src="https://giphy.com" width="30"></h3>
+  <h3><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 🙎 Nisar Ahmad Sakhi Nizhad | 💻 Junior Front-End Developer | 🛸 Mazar-i-Sharif, Afghanistan <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"></h3>
 </div>
 
 <p align="center">
@@ -36,7 +36,7 @@
       </ul>
     </td>
     <td width="45%" align="center">
-      <img height="220px" alt="Coding GIF" src="https://giphy.com" />
+      <img height="220px" alt="Coding GIF" src="https://media.giphy.com/media/3FjEPbKqEPhPpmC8uY/giphy.gif" />
     </td>
   </tr>
 </table>
@@ -57,31 +57,24 @@
 
 ### 🛠️ Languages and Tools
 
-<p align="center">
-  <!-- 🎯 آدرس‌های کاملاً تصحیح شده و مستقیم بج‌ها بر اساس لیست ارسالی شما -->
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+<h1>	
+   
+   ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
+   </h1>
 
 <br />
 
 ### 🛰️ What I Do
 
 <p align="center">
-   <img src="https://giphy.com" width="60%" />
+   <img src="https://media.giphy.com/media/f9XgHHnPnDjOF1hWpl/giphy.gif" width="60%" />
 </p>
    
 <br />
 
 <h2 align="center">🤝 Support</h2>
 
-<p align="center">🎀 Contributions (<a href="https://github.com" title="GitHub flow">GitHub Flow</a>), 🔥 issues, and 🥮 feature requests are most welcome!</p>
+<p align="center">🎀 Contributions (<a href="https://guides.github.com/introduction/flow" title="GitHub flow">GitHub Flow</a>), 🔥 issues, and 🥮 feature requests are most welcome!</p>
 <p align="center">💙 If you like my projects, Give them ⭐ and Share it with friends!</p>
 
 <p align="center">Made with ❤️ in Afghanistan</p>
